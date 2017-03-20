@@ -1,3 +1,5 @@
+A creature's affinity is defined by its _Alignment_ and it's _Nature_. You can have an Ethereal Dark, an Arcane Fire, or a Karmic Sand creature. Each of these affinities determines the types of actions a monster can take each turn.
+
 # About Alignments
 Alignments are special classes that most monsters have. These monsters gain special benefits when an action card is played that is of the same alignment.
 

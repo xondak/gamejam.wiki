@@ -8,7 +8,4 @@ By tapping the stacks, you'll draw a hand. A hand is a random selection of cards
 At the beginning of your turn you can discard a total of three cards. You can then draw back up to your hand limit.
 
 # 4. Signal Readiness
-Drop your first monster into the pile.
-
-# 5. Move Into Strategy Mode
-Click here to learn about Strategy Mode
+You signal your readiness by adding a monster to the pile. Once both players have played their first monster, the match begins.

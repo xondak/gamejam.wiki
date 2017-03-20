@@ -23,14 +23,14 @@ A monster's base attack power is:
 
 ***
 
-```Veslither has:
+``Veslither has:
 A constitution of 30
 A resilience of 5
 And constitution of .8
-Therefore his base attack rate is 7.5```
+Therefore his base attack rate is 7.5``
 
 The base attack rate can be modified by different status cards. 
-```A Dark Enchantment would add 10% to Veslither's base attack power, making it 8.25```
+``A Dark Enchantment would add 10% to Veslither's base attack power, making it 8.25``
 
 ### Actions
 There are several denominations of Action cards. _Attack_, _status_,

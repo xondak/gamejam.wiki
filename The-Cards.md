@@ -17,6 +17,7 @@ This is similar to PP or Magic Points
 ### Constitution
 This is the rate the monster recovers _resilience_
 
+### Base Attack Power
 A monster's base attack power is:
 
 `(Max Sinew / Max Resilience) / Constitution`
@@ -30,10 +31,13 @@ A monster's base attack power is:
     Therefore his base attack rate is 7.5
 
 The base attack rate can be modified by different status cards. 
-    A Dark Enchantment would add 10% to Veslither's base attack power, making it 8.25
+    A Dark Enchantment attack card would add: 
+    10% to Veslither's base attack power
+    Making it 8.25
+    A Dark Enchantment would also add .4% against Light-natured monsters
 
 ### Actions
-There are several denominations of Action cards. _Attack_, _status_,
+There are several denominations of Action cards. _Attack_, _defense_, and _status_.
 
 ## Creating a Deck
 Creating a deck is important. Your deck is where you draw your hands from, which is what you use to play the game.

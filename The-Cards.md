@@ -2,9 +2,9 @@
 You have a persistent collection of cards from which you may prepare your decks. You may have an unlimited number of prepared decks, but note that **any one card can only be a part of a single deck**. 
 
 ## Two types of cards
-Your collection is separated into three (3) types of cards: _monsters_, and _action_.
+Your collection is separated into two (2) types of cards: _monsters_, and _action_.
 
-### Monsters
+## Monsters
 Monsters are exactly what they sound like. Monsters have only a single, basic attack at their disposal. These attacks are augmented by affinities.
 
 Monsters also have three stats:

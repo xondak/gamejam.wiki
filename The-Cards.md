@@ -1,14 +1,19 @@
 # Your collection
 You have a persistent collection of cards from which you may prepare your decks. You may have an unlimited number of prepared decks, but note that **any one card can only be a part of a single deck**. 
 
-## Two types of cards
-Your collection is separated into two (2) types of cards: _monsters_, and _action_.
+## Three types of cards
+Your collection is separated into three (3) types of cards: _monsters_, _status_, _action_.
 
 ## Monsters
 Monsters are exactly what they sound like. Monsters have only a single, basic attack at their disposal. These attacks are augmented by affinities.
 
-### Actions
-There are several denominations of Action cards. _Attack_, _defense_, and _status_.
+### Status Cards
+Status cards augment the stats of your monster. These cards stay with your monster unless you remove them or the monster dies.
+
+### Action Cards
+There are several denominations of Action cards. _Attack_, _defense_, _drop_, _trade_, and _recall_.
+
+These last for a single use and are then discarded.
 
 ## Creating a Deck
 Creating a deck is important. Your deck is where you draw your hands from, which is what you use to play the game.

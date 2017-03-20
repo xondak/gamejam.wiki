@@ -20,7 +20,7 @@ This is the rate the monster recovers _resilience_
 ### Base Attack Power
 A monster's base attack power is:
 
-`(Max Sinew / Max Resilience) / Constitution`
+`(Max Sinew / Max Resilience) / Constitution // We need a better formula`
 
 ***
 

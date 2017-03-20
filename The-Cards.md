@@ -2,7 +2,38 @@
 You have a persistent collection of cards from which you may prepare your decks. You may have an unlimited number of prepared decks, but note that **any one card can only be a part of a single deck**. 
 
 ## Two types of cards
-Your collection is separated into three (3) types of cards: _monsters_, _status_, and _powers_.
+Your collection is separated into three (3) types of cards: _monsters_, and _action_.
+
+### Monsters
+Monsters are exactly what they sound like. Monsters have only a single, basic attack at their disposal. These attacks are augmented by affinities.
+
+Monsters also have three stats:
+### Sinew
+This is similar to HP
+
+### Resilience
+This is similar to PP or Magic Points
+
+### Constitution
+This is the rate the monster recovers _resilience_
+
+A monster's base attack power is:
+
+`(Max Sinew / Max Resilience) / Constitution`
+
+***
+
+`Veslither has:
+A constitution of 30
+A resilience of 5
+And constitution of .8
+Therefore his base attack rate is 7.5`
+
+The base attack rate can be modified by different status cards. 
+`A Dark Enchantment would add 10% to Veslither's base attack power, making it 8.25`
+
+### Actions
+There are several denominations of Action cards. _Attack_, _status_,
 
 ## Creating a Deck
 Creating a deck is important. Your deck is where you draw your hands from, which is what you use to play the game.
@@ -17,3 +48,4 @@ Your Monster Hand consists of five (5) monsters. These five are drawn randomly f
 
 ### The Action Hand
 Your Action Hand consists of eight (8) action cards. These eight are drawn randomly from the thirty (30) action cards available in the Action Deck. Your Action Hand should always consist of eight cards.
+***

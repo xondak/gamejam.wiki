@@ -15,17 +15,16 @@ There are several denominations of Action cards. _Attack_, _defense_, _drop_, _t
 
 These last for a single use and are then discarded.
 
-## Creating a Deck
+## What is a Deck?
 Creating a deck is important. Your deck is where you draw your hands from, which is what you use to play the game.
 
 Create a deck by choosing twelve (12) monsters and thirty (30) action cards. You should choose decks that work well together. For example: choose monsters with similar alignments or of the same element, or that benefit from the same types of action cards.
 
 # Preparing Decks
-You have two (2) decks while playing. The _monster_ deck and the _action_ deck.
+You have two (2) stacks of cards while playing. The _monster_ deck and the _action_ deck.
 
 ### The Monster Hand
 Your Monster Hand consists of five (5) monsters. These five are drawn randomly from the total twelve (12) available in the Monster Deck. Your Monster Hand does not normally replenish during a game.
 
 ### The Action Hand
 Your Action Hand consists of eight (8) action cards. These eight are drawn randomly from the thirty (30) action cards available in the Action Deck. Your Action Hand should always consist of eight cards.
-***

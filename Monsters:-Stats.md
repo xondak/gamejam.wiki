@@ -27,6 +27,7 @@ Example:
 
 The base attack rate can be modified by different status cards. 
 A Dark Enchantment attack card would add: 
+
     10% to Veslither's base attack power
     Making it 8.25
     A Dark Enchantment would also add an additional.4% against Light-natured monsters
